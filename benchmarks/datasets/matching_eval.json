@@ -1,0 +1,224 @@
+{
+  "description": "Human-reviewed evaluation dataset for resume-to-job matching quality (mocked/deterministic evaluation).",
+  "profile": {
+    "name": "Sample Candidate",
+    "current_title": "Software Engineer II",
+    "years_experience": 3,
+    "core_skills": [
+      "Go",
+      "Java",
+      "Python",
+      "distributed systems",
+      "Kubernetes",
+      "Kafka",
+      "gRPC",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Terraform",
+      "observability",
+      "TCP/IP",
+      "HTTP",
+      "DNS",
+      "system design"
+    ],
+    "domains": [
+      "backend services",
+      "distributed systems",
+      "CDN and edge networking",
+      "platform infrastructure"
+    ],
+    "notable_projects": [
+      "Rebuilt a request-routing layer in Go, cutting p99 latency from 340ms to 95ms",
+      "Owned the migration of 40 services onto Kubernetes with zero customer-facing downtime",
+      "Built a Kafka-based event pipeline handling 1.2B events/day"
+    ],
+    "education": "B.E. Computer Science, 2022",
+    "target_titles": [
+      "Software Engineer",
+      "Backend Engineer",
+      "Software Development Engineer",
+      "Site Reliability Engineer",
+      "Platform Engineer"
+    ],
+    "seniority": "mid"
+  },
+  "cases": [
+    {
+      "job_id": "eval:1",
+      "company": "Acme Edge",
+      "title": "Software Engineer II, Distributed Systems",
+      "location": "Bengaluru, India",
+      "description": "Build low-latency distributed services in Go and Java. Operate Kubernetes, Kafka, Redis, and HTTP/DNS traffic routing at scale. 3+ years backend experience.",
+      "human_relevant": true,
+      "human_label": "strong_match",
+      "expected_matched_skills": ["Go", "Java", "distributed systems", "Kubernetes", "Kafka", "Redis", "HTTP", "DNS"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:2",
+      "company": "QuantStack",
+      "title": "Backend Engineer (Go)",
+      "location": "Bangalore, India",
+      "description": "Real-time market data pipeline in Go, gRPC, Kafka, Kubernetes, PostgreSQL. 2-5 years experience.",
+      "human_relevant": true,
+      "human_label": "strong_match",
+      "expected_matched_skills": ["Go", "gRPC", "Kafka", "Kubernetes", "PostgreSQL"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:3",
+      "company": "CloudEdge",
+      "title": "Site Reliability Engineer",
+      "location": "Remote (India)",
+      "description": "Own SLOs, Kubernetes multi-region fleet, Terraform, observability, Go/Python automation, TCP/IP networking.",
+      "human_relevant": true,
+      "human_label": "good_match",
+      "expected_matched_skills": ["Kubernetes", "Terraform", "observability", "Go", "Python", "TCP/IP"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:4",
+      "company": "NovaPay",
+      "title": "Software Development Engineer, Core Infra",
+      "location": "Bengaluru, India",
+      "description": "Java, Kafka, PostgreSQL, Redis, Docker microservices for payments ledger. 3+ years.",
+      "human_relevant": true,
+      "human_label": "good_match",
+      "expected_matched_skills": ["Java", "Kafka", "PostgreSQL", "Redis", "Docker"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:5",
+      "company": "HelioScale",
+      "title": "Platform Engineer",
+      "location": "Bengaluru, India",
+      "description": "Internal developer platform on Kubernetes, Docker, Terraform, Python, Go, observability pipelines.",
+      "human_relevant": true,
+      "human_label": "strong_match",
+      "expected_matched_skills": ["Kubernetes", "Docker", "Terraform", "Python", "Go", "observability"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:6",
+      "company": "DataPulse",
+      "title": "Backend Software Engineer",
+      "location": "Bengaluru, India",
+      "description": "High-throughput event ingestion with Kafka, Go, PostgreSQL, gRPC, distributed systems design.",
+      "human_relevant": true,
+      "human_label": "good_match",
+      "expected_matched_skills": ["Kafka", "Go", "PostgreSQL", "gRPC", "distributed systems"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:7",
+      "company": "NetCore",
+      "title": "Network Software Engineer",
+      "location": "Remote",
+      "description": "L4/L7 proxy routing, TCP/IP, HTTP, DNS, Go, Linux observability. 2-4 years.",
+      "human_relevant": true,
+      "human_label": "strong_match",
+      "expected_matched_skills": ["TCP/IP", "HTTP", "DNS", "Go", "observability"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:8",
+      "company": "FinGrid",
+      "title": "Backend Engineer (Python/Go)",
+      "location": "Bengaluru, India",
+      "description": "Build APIs in Python and Go backed by PostgreSQL, Redis, Docker, Kubernetes.",
+      "human_relevant": true,
+      "human_label": "good_match",
+      "expected_matched_skills": ["Python", "Go", "PostgreSQL", "Redis", "Docker", "Kubernetes"],
+      "expected_missing_skills": []
+    },
+    {
+      "job_id": "eval:9",
+      "company": "ScaleMesh",
+      "title": "Staff Software Engineer, Storage",
+      "location": "Bengaluru, India",
+      "description": "10+ years required. Lead 4 teams, own org-wide architecture for petabyte storage in C++ and Rust.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["10+ years experience", "Rust", "C++"]
+    },
+    {
+      "job_id": "eval:10",
+      "company": "PixelCraft",
+      "title": "Frontend Engineer, Design Systems",
+      "location": "Bengaluru, India",
+      "description": "React, TypeScript, CSS, Figma, accessibility, Storybook component library.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["React", "TypeScript", "CSS"]
+    },
+    {
+      "job_id": "eval:11",
+      "company": "MobileFirst",
+      "title": "iOS Engineer",
+      "location": "Bengaluru, India",
+      "description": "Swift, SwiftUI, UIKit, CoreData, App Store release pipelines.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["Swift", "SwiftUI", "iOS"]
+    },
+    {
+      "job_id": "eval:12",
+      "company": "AI Research Lab",
+      "title": "Machine Learning Scientist",
+      "location": "Bengaluru, India",
+      "description": "PhD in ML/NLP, PyTorch, CUDA kernel optimization, RLHF training.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": ["Python"],
+      "expected_missing_skills": ["PhD", "PyTorch", "CUDA"]
+    },
+    {
+      "job_id": "eval:13",
+      "company": "SalesForceOne",
+      "title": "Enterprise Account Executive",
+      "location": "Mumbai, India",
+      "description": "Own $3M ARR quota selling SaaS to CIOs and VPs.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["Enterprise SaaS Sales"]
+    },
+    {
+      "job_id": "eval:14",
+      "company": "LegacyBank",
+      "title": "Mainframe COBOL Developer",
+      "location": "Pune, India",
+      "description": "COBOL, JCL, DB2, CICS batch processing for core banking.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["COBOL", "JCL", "DB2"]
+    },
+    {
+      "job_id": "eval:15",
+      "company": "CloudNative",
+      "title": "Engineering Manager, Platform",
+      "location": "Bengaluru, India",
+      "description": "5+ years people management leading 12 engineers. Hiring, roadmaps, performance reviews.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": ["Kubernetes"],
+      "expected_missing_skills": ["5+ years people management"]
+    },
+    {
+      "job_id": "eval:16",
+      "company": "DataWare",
+      "title": "Data Scientist, Growth",
+      "location": "Bengaluru, India",
+      "description": "Causal inference, A/B experimentation, SQL, R, dbt, Looker.",
+      "human_relevant": false,
+      "human_label": "skip",
+      "expected_matched_skills": [],
+      "expected_missing_skills": ["Causal inference", "dbt", "R"]
+    }
+  ]
+}

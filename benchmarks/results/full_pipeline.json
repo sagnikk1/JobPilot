@@ -1,0 +1,82 @@
+{
+  "benchmark": "full_pipeline",
+  "mode": "mocked_end_to_end",
+  "environment": {
+    "timestamp_utc": "2026-12-22T07:08:49+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD",
+    "cpu_cores": 12,
+    "python_version": "3.13.14",
+    "dependencies": {
+      "requests": "2.34.2",
+      "PyYAML": "6.0.3"
+    }
+  },
+  "results": [
+    {
+      "input_jobs": 20,
+      "iterations": 3,
+      "mode": "mocked_http_15ms_and_mocked_llm_5ms",
+      "jobs_retained_after_filter": 20,
+      "jobs_evaluated_by_ai": 20,
+      "jobs_in_digest": 5,
+      "baseline_mean_ms": 677.0838,
+      "optimised_mean_ms": 50.7353,
+      "optimised_p50_ms": 50.3436,
+      "optimised_p95_ms": 51.4728,
+      "baseline_jobs_per_sec": 29.54,
+      "optimised_jobs_per_sec": 394.2,
+      "latency_improvement_pct": 92.51,
+      "throughput_improvement_pct": 1234.46
+    },
+    {
+      "input_jobs": 50,
+      "iterations": 3,
+      "mode": "mocked_http_15ms_and_mocked_llm_5ms",
+      "jobs_retained_after_filter": 30,
+      "jobs_evaluated_by_ai": 30,
+      "jobs_in_digest": 5,
+      "baseline_mean_ms": 682.1845,
+      "optimised_mean_ms": 56.3838,
+      "optimised_p50_ms": 56.2592,
+      "optimised_p95_ms": 56.9706,
+      "baseline_jobs_per_sec": 73.29,
+      "optimised_jobs_per_sec": 886.78,
+      "latency_improvement_pct": 91.73,
+      "throughput_improvement_pct": 1109.96
+    },
+    {
+      "input_jobs": 100,
+      "iterations": 3,
+      "mode": "mocked_http_15ms_and_mocked_llm_5ms",
+      "jobs_retained_after_filter": 30,
+      "jobs_evaluated_by_ai": 30,
+      "jobs_in_digest": 5,
+      "baseline_mean_ms": 682.0499,
+      "optimised_mean_ms": 57.569,
+      "optimised_p50_ms": 57.1673,
+      "optimised_p95_ms": 58.3371,
+      "baseline_jobs_per_sec": 146.62,
+      "optimised_jobs_per_sec": 1737.05,
+      "latency_improvement_pct": 91.56,
+      "throughput_improvement_pct": 1084.73
+    },
+    {
+      "input_jobs": 250,
+      "iterations": 3,
+      "mode": "mocked_http_15ms_and_mocked_llm_5ms",
+      "jobs_retained_after_filter": 30,
+      "jobs_evaluated_by_ai": 30,
+      "jobs_in_digest": 5,
+      "baseline_mean_ms": 729.1856,
+      "optimised_mean_ms": 59.0031,
+      "optimised_p50_ms": 59.0667,
+      "optimised_p95_ms": 59.734,
+      "baseline_jobs_per_sec": 342.85,
+      "optimised_jobs_per_sec": 4237.07,
+      "latency_improvement_pct": 91.91,
+      "throughput_improvement_pct": 1135.84
+    }
+  ]
+}

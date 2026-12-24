@@ -1,0 +1,5 @@
+input_jobs,iterations,mode,jobs_retained_after_filter,jobs_evaluated_by_ai,jobs_in_digest,baseline_mean_ms,optimised_mean_ms,optimised_p50_ms,optimised_p95_ms,baseline_jobs_per_sec,optimised_jobs_per_sec,latency_improvement_pct,throughput_improvement_pct
+20,3,mocked_http_15ms_and_mocked_llm_5ms,20,20,5,677.0838,50.7353,50.3436,51.4728,29.54,394.2,92.51,1234.46
+50,3,mocked_http_15ms_and_mocked_llm_5ms,30,30,5,682.1845,56.3838,56.2592,56.9706,73.29,886.78,91.73,1109.96
+100,3,mocked_http_15ms_and_mocked_llm_5ms,30,30,5,682.0499,57.569,57.1673,58.3371,146.62,1737.05,91.56,1084.73
+250,3,mocked_http_15ms_and_mocked_llm_5ms,30,30,5,729.1856,59.0031,59.0667,59.734,342.85,4237.07,91.91,1135.84

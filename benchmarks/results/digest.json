@@ -1,0 +1,62 @@
+{
+  "benchmark": "digest",
+  "mode": "deterministic_in_memory",
+  "environment": {
+    "timestamp_utc": "2026-12-22T07:08:40+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD",
+    "cpu_cores": 12,
+    "python_version": "3.13.14",
+    "dependencies": {
+      "requests": "2.34.2",
+      "PyYAML": "6.0.3"
+    }
+  },
+  "results": [
+    {
+      "input_jobs": 25,
+      "iterations": 20,
+      "baseline_mean_ms": 0.094,
+      "baseline_p95_ms": 0.1127,
+      "optimised_mean_ms": 0.2093,
+      "optimised_p50_ms": 0.1933,
+      "optimised_p95_ms": 0.2726,
+      "html_size_bytes": 65645,
+      "time_delta_pct": -122.66
+    },
+    {
+      "input_jobs": 50,
+      "iterations": 20,
+      "baseline_mean_ms": 0.1834,
+      "baseline_p95_ms": 0.2353,
+      "optimised_mean_ms": 0.5341,
+      "optimised_p50_ms": 0.4285,
+      "optimised_p95_ms": 0.7455,
+      "html_size_bytes": 130074,
+      "time_delta_pct": -191.22
+    },
+    {
+      "input_jobs": 100,
+      "iterations": 20,
+      "baseline_mean_ms": 0.4796,
+      "baseline_p95_ms": 0.5862,
+      "optimised_mean_ms": 0.9688,
+      "optimised_p50_ms": 0.9396,
+      "optimised_p95_ms": 1.0982,
+      "html_size_bytes": 259341,
+      "time_delta_pct": -102.0
+    },
+    {
+      "input_jobs": 250,
+      "iterations": 20,
+      "baseline_mean_ms": 1.2225,
+      "baseline_p95_ms": 1.8112,
+      "optimised_mean_ms": 2.8742,
+      "optimised_p50_ms": 2.8287,
+      "optimised_p95_ms": 3.1767,
+      "html_size_bytes": 647137,
+      "time_delta_pct": -135.11
+    }
+  ]
+}

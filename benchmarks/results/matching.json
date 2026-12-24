@@ -1,0 +1,109 @@
+{
+  "benchmark": "matching",
+  "mode": "mocked_llm",
+  "environment": {
+    "timestamp_utc": "2026-12-22T07:08:40+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD",
+    "cpu_cores": 12,
+    "python_version": "3.13.14",
+    "dependencies": {
+      "requests": "2.34.2",
+      "PyYAML": "6.0.3"
+    }
+  },
+  "quality_evaluation": {
+    "eval_dataset_size": 16,
+    "note": "Evaluated with deterministic mock provider + keyword baseline against human-reviewed labels.",
+    "keyword_baseline": {
+      "accuracy": 0.75,
+      "precision": 1.0,
+      "recall": 0.5,
+      "tp": 4,
+      "fp": 0,
+      "tn": 8,
+      "fn": 4
+    },
+    "optimised_structured_mock": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 8,
+      "fp": 0,
+      "tn": 8,
+      "fn": 0,
+      "invalid_structured_responses": 0,
+      "prompt_tokens": 1324,
+      "completion_tokens": 896,
+      "total_tokens": 2220,
+      "estimated_cost_usd_gemini_2_0_flash": 0.000491
+    }
+  },
+  "results": [
+    {
+      "input_jobs": 25,
+      "iterations": 3,
+      "mode": "mocked_llm_5ms_per_batch",
+      "baseline_mean_ms": 22.2802,
+      "optimised_cold_mean_ms": 22.2215,
+      "optimised_warm_cache_mean_ms": 0.1252,
+      "batch_avg_ms": 5.3724,
+      "batch_p50_ms": 5.3123,
+      "batch_p95_ms": 5.588,
+      "tokens_per_run": 4722,
+      "tokens_per_job": 188.9,
+      "invalid_items": 0,
+      "failed_batches": 0,
+      "warm_cache_improvement_pct": 99.44
+    },
+    {
+      "input_jobs": 50,
+      "iterations": 3,
+      "mode": "mocked_llm_5ms_per_batch",
+      "baseline_mean_ms": 38.934,
+      "optimised_cold_mean_ms": 38.8601,
+      "optimised_warm_cache_mean_ms": 0.2107,
+      "batch_avg_ms": 5.4049,
+      "batch_p50_ms": 5.3906,
+      "batch_p95_ms": 5.5224,
+      "tokens_per_run": 9214,
+      "tokens_per_job": 184.3,
+      "invalid_items": 0,
+      "failed_batches": 0,
+      "warm_cache_improvement_pct": 99.46
+    },
+    {
+      "input_jobs": 100,
+      "iterations": 3,
+      "mode": "mocked_llm_5ms_per_batch",
+      "baseline_mean_ms": 72.5701,
+      "optimised_cold_mean_ms": 72.061,
+      "optimised_warm_cache_mean_ms": 0.3727,
+      "batch_avg_ms": 5.4044,
+      "batch_p50_ms": 5.3948,
+      "batch_p95_ms": 5.586,
+      "tokens_per_run": 18207,
+      "tokens_per_job": 182.1,
+      "invalid_items": 0,
+      "failed_batches": 0,
+      "warm_cache_improvement_pct": 99.49
+    },
+    {
+      "input_jobs": 250,
+      "iterations": 3,
+      "mode": "mocked_llm_5ms_per_batch",
+      "baseline_mean_ms": 176.9305,
+      "optimised_cold_mean_ms": 178.4427,
+      "optimised_warm_cache_mean_ms": 0.6138,
+      "batch_avg_ms": 5.4374,
+      "batch_p50_ms": 5.4001,
+      "batch_p95_ms": 5.7562,
+      "tokens_per_run": 45404,
+      "tokens_per_job": 181.6,
+      "invalid_items": 0,
+      "failed_batches": 0,
+      "warm_cache_improvement_pct": 99.65
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+input_jobs,boards,iterations,mode,baseline_mean_ms,baseline_p50_ms,baseline_p95_ms,baseline_jobs_per_sec,optimised_mean_ms,optimised_p50_ms,optimised_p95_ms,optimised_jobs_per_sec,unique_retained,failed_requests,retry_count,latency_improvement_pct,throughput_improvement_pct,avg_provider_ms
+20,10,5,mocked_http_15ms,658.5491,658.5373,659.7198,30.37,33.121,32.8835,33.8979,603.85,20,0,0,94.97,1888.31,"{'greenhouse': 15.52, 'lever': 15.58, 'ashby': 15.46}"
+50,10,5,mocked_http_15ms,659.3975,659.3319,660.0162,75.83,33.0955,33.0623,33.3775,1510.78,50,0,0,94.98,1892.32,"{'greenhouse': 15.55, 'lever': 15.51, 'ashby': 15.48}"
+100,10,5,mocked_http_15ms,658.8963,658.3746,659.8517,151.77,33.5771,33.3909,34.0022,2978.22,100,0,0,94.9,1862.32,"{'greenhouse': 15.72, 'lever': 15.55, 'ashby': 15.47}"
+250,10,5,mocked_http_15ms,659.8351,659.5799,660.3035,378.88,35.2779,35.3107,35.51,7086.59,100,0,0,94.65,1770.4,"{'greenhouse': 15.79, 'lever': 15.78, 'ashby': 15.61}"

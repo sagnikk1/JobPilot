@@ -1,0 +1,114 @@
+{
+  "benchmark": "discovery",
+  "mode": "mocked_http",
+  "environment": {
+    "timestamp_utc": "2026-12-22T07:08:38+00:00",
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD",
+    "cpu_cores": 12,
+    "python_version": "3.13.14",
+    "dependencies": {
+      "requests": "2.34.2",
+      "PyYAML": "6.0.3"
+    }
+  },
+  "results": [
+    {
+      "input_jobs": 20,
+      "boards": 10,
+      "iterations": 5,
+      "mode": "mocked_http_15ms",
+      "baseline_mean_ms": 658.5491,
+      "baseline_p50_ms": 658.5373,
+      "baseline_p95_ms": 659.7198,
+      "baseline_jobs_per_sec": 30.37,
+      "optimised_mean_ms": 33.121,
+      "optimised_p50_ms": 32.8835,
+      "optimised_p95_ms": 33.8979,
+      "optimised_jobs_per_sec": 603.85,
+      "unique_retained": 20,
+      "failed_requests": 0,
+      "retry_count": 0,
+      "latency_improvement_pct": 94.97,
+      "throughput_improvement_pct": 1888.31,
+      "avg_provider_ms": {
+        "greenhouse": 15.52,
+        "lever": 15.58,
+        "ashby": 15.46
+      }
+    },
+    {
+      "input_jobs": 50,
+      "boards": 10,
+      "iterations": 5,
+      "mode": "mocked_http_15ms",
+      "baseline_mean_ms": 659.3975,
+      "baseline_p50_ms": 659.3319,
+      "baseline_p95_ms": 660.0162,
+      "baseline_jobs_per_sec": 75.83,
+      "optimised_mean_ms": 33.0955,
+      "optimised_p50_ms": 33.0623,
+      "optimised_p95_ms": 33.3775,
+      "optimised_jobs_per_sec": 1510.78,
+      "unique_retained": 50,
+      "failed_requests": 0,
+      "retry_count": 0,
+      "latency_improvement_pct": 94.98,
+      "throughput_improvement_pct": 1892.32,
+      "avg_provider_ms": {
+        "greenhouse": 15.55,
+        "lever": 15.51,
+        "ashby": 15.48
+      }
+    },
+    {
+      "input_jobs": 100,
+      "boards": 10,
+      "iterations": 5,
+      "mode": "mocked_http_15ms",
+      "baseline_mean_ms": 658.8963,
+      "baseline_p50_ms": 658.3746,
+      "baseline_p95_ms": 659.8517,
+      "baseline_jobs_per_sec": 151.77,
+      "optimised_mean_ms": 33.5771,
+      "optimised_p50_ms": 33.3909,
+      "optimised_p95_ms": 34.0022,
+      "optimised_jobs_per_sec": 2978.22,
+      "unique_retained": 100,
+      "failed_requests": 0,
+      "retry_count": 0,
+      "latency_improvement_pct": 94.9,
+      "throughput_improvement_pct": 1862.32,
+      "avg_provider_ms": {
+        "greenhouse": 15.72,
+        "lever": 15.55,
+        "ashby": 15.47
+      }
+    },
+    {
+      "input_jobs": 250,
+      "boards": 10,
+      "iterations": 5,
+      "mode": "mocked_http_15ms",
+      "baseline_mean_ms": 659.8351,
+      "baseline_p50_ms": 659.5799,
+      "baseline_p95_ms": 660.3035,
+      "baseline_jobs_per_sec": 378.88,
+      "optimised_mean_ms": 35.2779,
+      "optimised_p50_ms": 35.3107,
+      "optimised_p95_ms": 35.51,
+      "optimised_jobs_per_sec": 7086.59,
+      "unique_retained": 100,
+      "failed_requests": 0,
+      "retry_count": 0,
+      "latency_improvement_pct": 94.65,
+      "throughput_improvement_pct": 1770.4,
+      "avg_provider_ms": {
+        "greenhouse": 15.79,
+        "lever": 15.78,
+        "ashby": 15.61
+      }
+    }
+  ]
+}
